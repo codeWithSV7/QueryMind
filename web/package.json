@@ -1,0 +1,6 @@
+{
+  "name":"querymind-workspace","version":"1.0.0","type":"module","private":true,
+  "scripts":{"dev":"vite","build":"vite build"},
+  "dependencies":{"react":"^19.1.1","react-dom":"^19.1.1","lucide-react":"^0.542.0","@fontsource-variable/dm-sans":"^5.2.5","plotly.js-basic-dist-min":"^3.1.0"},
+  "devDependencies":{"vite":"^7.1.0","@tailwindcss/vite":"^4.1.12","tailwindcss":"^4.1.12","prettier":"^3.6.2"}
+}
